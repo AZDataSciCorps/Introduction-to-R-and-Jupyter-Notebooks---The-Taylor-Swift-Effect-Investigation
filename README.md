@@ -1,6 +1,6 @@
-# AZDSC-first-binder
+# Introduction to R and Jupyter Notebooks by Analyzing the Taylor Swift Effect
 
-## R Jupyter Notebook with Binder
+## Open Through Binder:
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/FernChatters/AZDSC-first-binder/HEAD?urlpath=%2Fdoc%2Ftree%2FIntroduction+to+R+and+Jupyter+Notebooks+by+Analyzing+the+Taylor+Swift+Effect.ipynb)
 
