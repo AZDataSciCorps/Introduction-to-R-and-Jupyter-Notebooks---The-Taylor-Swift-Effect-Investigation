@@ -2,7 +2,7 @@
 
 ## Open Through Binder:
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/FernChatters/AZDSC-first-binder/HEAD?urlpath=%2Fdoc%2Ftree%2FIntroduction+to+R+and+Jupyter+Notebooks+by+Analyzing+the+Taylor+Swift+Effect.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AZDataSciCorps/Introduction-to-R-and-Jupyter-Notebooks---The-Taylor-Swift-Effect-Investigation/HEAD?urlpath=%2Fdoc%2Ftree%2FIntroduction+to+R+and+Jupyter+Notebooks+by+Analyzing+the+Taylor+Swift+Effect.ipynb)
 
 This repo contains R Jupyter notebooks and an `install.R` file for Binder.  
 Run the notebook in the Binder environment to see outputs and reproduce results.
